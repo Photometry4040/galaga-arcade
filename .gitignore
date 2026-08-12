@@ -3,3 +3,4 @@ dist/
 .next/
 .vinext/
 .wrangler/
+.DS_Store
